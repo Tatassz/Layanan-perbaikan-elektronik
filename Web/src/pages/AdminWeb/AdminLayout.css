@@ -1,0 +1,306 @@
+/* Layout utama admin */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1e293b, #020617 55%);
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Topbar */
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-topbar h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.admin-topbar p {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.admin-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-search-input {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 999px;
+  border: 1px solid #1f2937;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #e5e7eb;
+  min-width: 220px;
+}
+
+.admin-search-input::placeholder {
+  color: #6b7280;
+}
+
+.admin-search-input:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+.admin-notif-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid #1f2937;
+  background: rgba(15, 23, 42, 0.9);
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.admin-notif-btn:hover {
+  background: rgba(22, 163, 74, 0.15);
+  border-color: #22c55e;
+  transform: translateY(-1px);
+}
+
+/* Cards */
+.admin-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-card {
+  background: radial-gradient(circle at top, #1f2937, #020617 65%);
+  border-radius: 16px;
+  padding: 14px 16px;
+  border: 1px solid rgba(15, 23, 42, 0.9);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.8);
+}
+
+.admin-card-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #9ca3af;
+  margin: 0 0 4px 0;
+}
+
+.admin-card-value {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.admin-card-desc {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Table container */
+.admin-table-card {
+  background: radial-gradient(circle at top, #1f2937, #020617 65%);
+  border-radius: 16px;
+  padding: 14px 16px;
+  border: 1px solid rgba(15, 23, 42, 0.9);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.8);
+}
+
+.admin-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.admin-card-header h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.admin-btn-primary {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: none;
+  font-size: 13px;
+  background: #22c55e;
+  color: #022c22;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.admin-btn-primary:hover {
+  background: #16a34a;
+  box-shadow: 0 0 18px rgba(34, 197, 94, 0.55);
+  transform: translateY(-1px);
+}
+
+/* Table */
+.admin-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin-orders-table th,
+.admin-orders-table td {
+  padding: 8px 8px;
+  border-bottom: 1px solid #1f2937;
+  text-align: left;
+}
+
+.admin-orders-table thead {
+  background: rgba(15, 23, 42, 0.75);
+}
+
+.admin-orders-table th {
+  font-weight: 500;
+  color: #9ca3af;
+}
+
+.admin-orders-table tr:hover td {
+  background: rgba(15, 23, 42, 0.7);
+}
+
+/* Status badge */
+.admin-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  border: 1px solid #4b5563;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.admin-status-success {
+  border-color: rgba(34, 197, 94, 0.7);
+  color: #bbf7d0;
+  background: rgba(22, 163, 74, 0.12);
+}
+
+.admin-status-warning {
+  border-color: rgba(249, 115, 22, 0.7);
+  color: #fed7aa;
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.admin-status-info {
+  border-color: rgba(14, 165, 233, 0.7);
+  color: #bae6fd;
+  background: rgba(14, 165, 233, 0.12);
+}
+
+/* Buttons di table */
+.admin-btn-table {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  border: none;
+  cursor: pointer;
+  margin-right: 4px;
+  transition: 0.2s;
+}
+
+.admin-btn-detail {
+  background: rgba(59, 130, 246, 0.15);
+  color: #bfdbfe;
+}
+
+.admin-btn-update {
+  background: rgba(34, 197, 94, 0.16);
+  color: #bbf7d0;
+}
+
+.admin-btn-table:hover {
+  transform: translateY(-1px);
+}
+
+/* Filter bar di Orders */
+.admin-filter-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-filter-select,
+.admin-filter-input {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 999px;
+  border: 1px solid #1f2937;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #e5e7eb;
+}
+
+.admin-filter-input::placeholder {
+  color: #6b7280;
+}
+
+.admin-filter-select:focus,
+.admin-filter-input:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+  }
+
+  .admin-main {
+    padding: 14px;
+  }
+
+  .admin-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .admin-topbar-right {
+    width: 100%;
+  }
+
+  .admin-search-input {
+    width: 100%;
+  }
+}

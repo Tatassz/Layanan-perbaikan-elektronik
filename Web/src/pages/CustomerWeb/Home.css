@@ -1,0 +1,68 @@
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin-left: 220px; /* supaya tidak ketutup sidebar */
+  padding: 20px;
+  background-color: #f9fafb;
+  transition: margin-left 0.3s ease;
+}
+
+.pesan-button {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: #1e3a8a;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.pesan-button:hover {
+  background: #3b82f6; /* biru lebih terang saat hover */
+}
+.home-content {
+  text-align: center;
+  max-width: 1000px;
+}
+
+.home-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.home-subtitle {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 30px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.image-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.image-card:hover {
+  transform: scale(1.05);
+}
+
+.image-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain; /* gambar penuh tanpa terpotong */
+  background: #f3f4f6; /* biar ada background abu2 kalau ada ruang kosong */
+}
